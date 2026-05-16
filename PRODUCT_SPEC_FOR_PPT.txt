@@ -1,0 +1,81 @@
+================================================================================
+COGNIFY AI - NEURAL COMMAND CENTER: FULL SYSTEM SPECIFICATION
+================================================================================
+
+1. PROJECT OVERVIEW
+-------------------
+Cognify AI is a premium, AI-native educational platform designed to bridge the 
+gap between raw information and deep conceptual mastery. It utilizes a multi-LLM 
+orchestration layer and real-time biometric-inspired analytics to create a 
+personalized "Neural Command Center" for the modern learner.
+
+2. CORE PHILOSOPHY
+------------------
+- Cinematic UX: A high-fidelity glassmorphic interface inspired by futuristic command centers.
+- Neural Persistence: Every interaction is logged and analyzed to build a dynamic "Learning DNA".
+- Visual Synthesis: Complex concepts are automatically mapped into interactive Mermaid.js diagrams.
+
+3. ARTIFICIAL INTELLIGENCE STACK (LLMs & ML)
+--------------------------------------------
+- PRIMARY REASONING ENGINE (Cerebras Llama 3.1 8B): 
+  Used for ultra-low latency conversational responses, socratic questioning, 
+  and real-time "Mock Interview" feedback.
+- ANALYTICS ENGINE (Proprietary ML Heuristics):
+  Tracks "Focus Score", "Fatigue", and "Retention Gain".
+  Calculates "Learning DNA" signature (Visual vs. Verbal vs. Logical).
+- ORCHESTRATION LAYER:
+  A custom Node.js middleware that routes user intents to specialized prompts 
+  and sanitizes LLM output for stable visual rendering.
+
+4. DASHBOARD FEATURES & "NEURAL MODES" (TABS)
+---------------------------------------------
+A. NEURAL DNA (Default View)
+   - Real-time visualization of the user's cognitive profile.
+   - Dynamic charts tracking Visual, Verbal, and Logical processing peaks.
+   
+B. ANALOGY MODE
+   - Uses AI to map abstract technical concepts to real-world objects.
+   - Generates LR (Left-to-Right) Mermaid diagrams for intuitive mapping.
+
+C. SOCRATIC MODE
+   - An interactive heuristic guidance system.
+   - Instead of giving answers, it generates a progressive Question Tree 
+     using TD (Top-Down) Mermaid diagrams to guide the user to first principles.
+
+D. NEURAL ROADMAP
+   - Generates a 5-phase chronological learning journey.
+   - Visualized as a Top-Down flowchart milestones for structured progression.
+
+E. SYNTHESIS MODE
+   - Aggregates disparate information into a unified conceptual framework.
+   - Generates multi-layered relationship graphs (Mindmaps/Flowcharts).
+
+F. LIVE INTERVIEW MODAL
+   - Features a real-time camera feed and voice-driven interaction.
+   - Provides instant neural feedback on user confidence and conceptual accuracy.
+
+G. PASSIVE TRACKER (Intelligence Panel)
+   - Real-time monitoring of Focus (Neural Stability), Fatigue, and Retention.
+   - "Neural Insights" provide strategic recommendations based on current focus peaks.
+
+5. DATABASE & PERSISTENCE
+-------------------------
+- Mongoose/MongoDB Backend:
+  Stores "Neural Sessions" including intent, summary, topic, and retention metrics.
+- Adaptive History:
+  The "Active Sessions" widget dynamically reflects real session history, 
+  allowing users to jump back into previous learning states.
+
+6. TECH STACK SUMMARY
+---------------------
+- Frontend: Next.js 15, Tailwind CSS, Framer Motion, Mermaid.js, Lucide Icons.
+- Backend: Node.js, Express, Mongoose, MongoDB.
+- AI APIs: Cerebras (Llama 3.1), Google Gemini (Orchestration Fallback).
+- Visual Rendering: Custom React-Mermaid bridge with automatic syntax sanitization.
+
+7. KEY DIFFERENTIATORS FOR PRESENTATION
+---------------------------------------
+- Ultra-Low Latency: Responses under 1000ms for a "live" feel.
+- Visual-First: No "walls of text"; everything is mapped visually.
+- Data-Driven: Your learning profile is a persistent, evolving asset.
+================================================================================

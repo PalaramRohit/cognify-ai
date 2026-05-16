@@ -1,0 +1,14 @@
+[
+  {"text": "Crack FAANG in 3 months target Google software engineer master algorithms", "intent": "ROADMAP", "difficulty": "Hard", "domain": "career"},
+  {"text": "Learn rust from scratch zero knowledge novice complete beginner path", "intent": "ROADMAP", "difficulty": "Medium", "domain": "programming"},
+  {"text": "Explain quantum entanglement to a 5 year old using visual story", "intent": "ANALOGY", "difficulty": "Easy", "domain": "physics"},
+  {"text": "What is an event loop relate it to a restaurant kitchen chef", "intent": "ANALOGY", "difficulty": "Medium", "domain": "computer science"},
+  {"text": "I am trying to implement a hash map but getting collisions linked list", "intent": "SOCRATIC", "difficulty": "Hard", "domain": "programming"},
+  {"text": "Why is my React useEffect infinite looping what am I doing wrong", "intent": "SOCRATIC", "difficulty": "Hard", "domain": "web development"},
+  {"text": "Combine neural networks with evolutionary biology for a project idea", "intent": "SYNTHESIS", "difficulty": "Expert", "domain": "AI/Biology"},
+  {"text": "Synthesize microservices architecture and docker containers", "intent": "SYNTHESIS", "difficulty": "Advanced", "domain": "system design"},
+  {"text": "Map computer science event loop to culinary arts kitchen", "intent": "CROSS_DOMAIN", "difficulty": "Intermediate", "domain": "mapping"},
+  {"text": "Explain TCP IP handshake using postal service terms", "intent": "CROSS_DOMAIN", "difficulty": "Beginner", "domain": "networking"},
+  {"text": "Study partner for system design quiz me open discussion", "intent": "STUDY_PARTNER", "difficulty": "Hard", "domain": "studying"},
+  {"text": "Mock interview technical system design fresher role", "intent": "MOCK_INTERVIEW", "difficulty": "Hard", "domain": "career"}
+]
